@@ -1,0 +1,21 @@
+# OS / Python artifacts
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+
+# Public delivery assets only: keep internal records, scripts, ledgers, reports, and build data out
+*.md
+*.py
+*.sh
+*.bak
+*.csv
+*.log
+*.env
+.env*
+scripts/
+data/
+ledgers/
+reports/
+docs/
+backups/

@@ -1,0 +1,57 @@
+# かぞくお宿（kazokuoyado.com）
+
+> 0〜2歳の赤ちゃん連れ・子連れ・三世代旅行向けに、乳幼児の受け入れ、部屋食・個室食、客室露天風呂・貸切風呂、ベビー備品・離乳食対応を各宿泊施設の公式サイト一次確認のみで整理した全国温泉宿図鑑。
+
+## サイト統計（単一データ源: data/facilities.json）
+- 掲載施設数: 全300軒（全国86温泉エリア・年齢制限のある大人専用宿は全件除外）
+- 食事形式（部屋食・個室食）: 211軒（夕朝部屋食 42軒／夕食部屋食 67軒／個室食 102軒）
+- お風呂（客室露天・貸切風呂）: 233軒（客室露天風呂 171軒／貸切風呂 115軒／両方 54軒）
+- 離乳食対応（メニュー・市販品・温め）: 85軒
+- ベビー備品確認済: 139軒
+- 宿泊定員確認済: 108軒（うち三世代1室可 87軒）
+- 料金目安データ収録: 6軒（宿全体の最低料金ではなく対象客室等の条件付き目安を含む。最新料金・空室は各予約サイト・公式サイトで要確認）
+
+## 主要ページ
+- [トップページ](https://kazokuoyado.com/): 全国86エリア・全300軒のクイック検索と特集入口
+- [6軸絞り込み検索](https://kazokuoyado.com/search/): エリア・発地圏・食事・温泉・料金確認・備品キーワード検索
+- [特集・比較記事一覧](https://kazokuoyado.com/articles/): 目的別・エリア別・季節別の比較記事全28本
+- [掲載基準・6軸一次確認ルール](https://kazokuoyado.com/standards.html): 大人専用宿除外ルール・安全免責
+
+## 主要な目的別・季節別特集
+- [年末年始・冬休みの家族旅行](https://kazokuoyado.com/articles/nenmatsu-nenshi-family-onsen.html)
+- [1月の三連休・2月の祝日と週末](https://kazokuoyado.com/articles/winter-jan-feb-family-onsen.html)
+- [春休み（3〜4月）の子連れ温泉宿](https://kazokuoyado.com/articles/spring-break-family-onsen.html)
+- [GW・大型連休の子連れ温泉宿](https://kazokuoyado.com/articles/golden-week-family-onsen.html)
+- [三世代で1室に泊まれる宿（87軒）](https://kazokuoyado.com/articles/three-generation-futama-rooms.html)
+- [部屋食・個室食の子連れ宿（211軒）](https://kazokuoyado.com/articles/in-room-both-dining-ryokan.html)
+- [赤ちゃんの温泉デビュー（221軒）](https://kazokuoyado.com/articles/welcome-baby-and-babygoods.html)
+- [露天風呂付き客室・貸切風呂の宿（233軒）](https://kazokuoyado.com/articles/room-open-air-and-private-bath-family.html)
+- [キッズスペースのある宿（41軒）](https://kazokuoyado.com/articles/kids-space-family-ryokan.html)
+- [離乳食に対応した宿（85軒）](https://kazokuoyado.com/articles/baby-food-onsen-ryokan.html)
+- [離れ・ヴィラの子連れ宿（22軒）](https://kazokuoyado.com/articles/hanare-villa-family-onsen.html)
+- [車なしで行ける子連れ宿（182軒）](https://kazokuoyado.com/articles/station-shuttle-family-onsen.html)
+- [バリアフリー・段差少なめの宿（83軒）](https://kazokuoyado.com/articles/barrier-free-grandparents-onsen.html)
+- [源泉かけ流しの子連れ宿（40軒）](https://kazokuoyado.com/articles/natural-freeflow-family-onsen.html)
+
+## 主要なエリア別特集
+- [箱根・湯河原の子連れ宿（23軒）](https://kazokuoyado.com/articles/hakone-baby-room-dining.html)
+- [伊豆の子連れ宿（16軒）](https://kazokuoyado.com/articles/izu-baby-room-dining.html)
+- [熱海の子連れ宿（12軒）](https://kazokuoyado.com/articles/atami-shinkansen-family.html)
+- [那須・軽井沢の子連れ宿（29軒）](https://kazokuoyado.com/articles/nasu-karuizawa-family.html)
+- [有馬温泉の子連れ宿（8軒）](https://kazokuoyado.com/articles/arima-baby-kaisen-ryokan.html)
+- [別府・湯布院の子連れ宿（14軒）](https://kazokuoyado.com/articles/beppu-yufuin-hanare-family.html)
+- [関東・首都圏の子連れ宿（35軒）](https://kazokuoyado.com/articles/kanto-onsen-family-ryokan.html)
+- [東海・北陸・信州の子連れ宿（30軒）](https://kazokuoyado.com/articles/tokai-hokuriku-family-ryokan.html)
+- [関西・四国の子連れ宿（38軒）](https://kazokuoyado.com/articles/kansai-shikoku-family-ryokan.html)
+- [北海道・東北の子連れ宿（24軒）](https://kazokuoyado.com/articles/hokkaido-tohoku-kyushu-onsen.html)
+- [九州の子連れ宿（24軒）](https://kazokuoyado.com/articles/kyushu-family-onsen.html)
+- [東京・舞浜のベビー歓迎ホテル（6軒）](https://kazokuoyado.com/articles/tokyo-maihama-baby-hotels.html)
+- [沖縄の子連れリゾート（11軒）](https://kazokuoyado.com/articles/okinawa-baby-welcome-resort.html)
+
+## 対象客室の公式料金目安を確認した例（宿全体の最低料金ではありません）
+- [下呂温泉 水明館](https://kazokuoyado.com/hotel/gero-suimeikan.html)（岐阜県・下呂温泉）: 露天風呂付客室（臨川閣）・平日・2名1室 1泊81,400円〜（確認日: 2026-12-15）
+
+## 補足
+- 詳細インデックス: https://kazokuoyado.com/llms-full.txt
+- サイトマップ: https://kazokuoyado.com/sitemap.xml
+- 姉妹サイト: https://saunaoyado.com/（客室サウナ・貸切サウナ付き宿の専門図鑑）

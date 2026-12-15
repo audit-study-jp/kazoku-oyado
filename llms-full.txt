@@ -1,0 +1,147 @@
+# かぞくお宿（kazokuoyado.com）
+
+> 0〜2歳の赤ちゃん連れ・子連れ・三世代旅行向けに、乳幼児の受け入れ、部屋食・個室食、客室露天風呂・貸切風呂、ベビー備品・離乳食対応を各宿泊施設の公式サイト一次確認のみで整理した全国温泉宿図鑑。
+
+## サイト統計（単一データ源: data/facilities.json）
+- 掲載施設数: 全300軒（全国86温泉エリア・年齢制限のある大人専用宿は全件除外）
+- 食事形式（部屋食・個室食）: 211軒（夕朝部屋食 42軒／夕食部屋食 67軒／個室食 102軒）
+- お風呂（客室露天・貸切風呂）: 233軒（客室露天風呂 171軒／貸切風呂 115軒／両方 54軒）
+- 離乳食対応（メニュー・市販品・温め）: 85軒
+- ベビー備品確認済: 139軒
+- 宿泊定員確認済: 108軒（うち三世代1室可 87軒）
+- 料金目安データ収録: 6軒（宿全体の最低料金ではなく対象客室等の条件付き目安を含む。最新料金・空室は各予約サイト・公式サイトで要確認）
+
+## 主要ページ
+- [トップページ](https://kazokuoyado.com/): 全国86エリア・全300軒のクイック検索と特集入口
+- [6軸絞り込み検索](https://kazokuoyado.com/search/): エリア・発地圏・食事・温泉・料金確認・備品キーワード検索
+- [特集・比較記事一覧](https://kazokuoyado.com/articles/): 目的別・エリア別・季節別の比較記事全28本
+- [掲載基準・6軸一次確認ルール](https://kazokuoyado.com/standards.html): 大人専用宿除外ルール・安全免責
+
+## 主要な目的別・季節別特集
+- [年末年始・冬休みの家族旅行](https://kazokuoyado.com/articles/nenmatsu-nenshi-family-onsen.html)
+- [1月の三連休・2月の祝日と週末](https://kazokuoyado.com/articles/winter-jan-feb-family-onsen.html)
+- [春休み（3〜4月）の子連れ温泉宿](https://kazokuoyado.com/articles/spring-break-family-onsen.html)
+- [GW・大型連休の子連れ温泉宿](https://kazokuoyado.com/articles/golden-week-family-onsen.html)
+- [三世代で1室に泊まれる宿（87軒）](https://kazokuoyado.com/articles/three-generation-futama-rooms.html)
+- [部屋食・個室食の子連れ宿（211軒）](https://kazokuoyado.com/articles/in-room-both-dining-ryokan.html)
+- [赤ちゃんの温泉デビュー（221軒）](https://kazokuoyado.com/articles/welcome-baby-and-babygoods.html)
+- [露天風呂付き客室・貸切風呂の宿（233軒）](https://kazokuoyado.com/articles/room-open-air-and-private-bath-family.html)
+- [キッズスペースのある宿（41軒）](https://kazokuoyado.com/articles/kids-space-family-ryokan.html)
+- [離乳食に対応した宿（85軒）](https://kazokuoyado.com/articles/baby-food-onsen-ryokan.html)
+- [離れ・ヴィラの子連れ宿（22軒）](https://kazokuoyado.com/articles/hanare-villa-family-onsen.html)
+- [車なしで行ける子連れ宿（182軒）](https://kazokuoyado.com/articles/station-shuttle-family-onsen.html)
+- [バリアフリー・段差少なめの宿（83軒）](https://kazokuoyado.com/articles/barrier-free-grandparents-onsen.html)
+- [源泉かけ流しの子連れ宿（40軒）](https://kazokuoyado.com/articles/natural-freeflow-family-onsen.html)
+
+## 主要なエリア別特集
+- [箱根・湯河原の子連れ宿（23軒）](https://kazokuoyado.com/articles/hakone-baby-room-dining.html)
+- [伊豆の子連れ宿（16軒）](https://kazokuoyado.com/articles/izu-baby-room-dining.html)
+- [熱海の子連れ宿（12軒）](https://kazokuoyado.com/articles/atami-shinkansen-family.html)
+- [那須・軽井沢の子連れ宿（29軒）](https://kazokuoyado.com/articles/nasu-karuizawa-family.html)
+- [有馬温泉の子連れ宿（8軒）](https://kazokuoyado.com/articles/arima-baby-kaisen-ryokan.html)
+- [別府・湯布院の子連れ宿（14軒）](https://kazokuoyado.com/articles/beppu-yufuin-hanare-family.html)
+- [関東・首都圏の子連れ宿（35軒）](https://kazokuoyado.com/articles/kanto-onsen-family-ryokan.html)
+- [東海・北陸・信州の子連れ宿（30軒）](https://kazokuoyado.com/articles/tokai-hokuriku-family-ryokan.html)
+- [関西・四国の子連れ宿（38軒）](https://kazokuoyado.com/articles/kansai-shikoku-family-ryokan.html)
+- [北海道・東北の子連れ宿（24軒）](https://kazokuoyado.com/articles/hokkaido-tohoku-kyushu-onsen.html)
+- [九州の子連れ宿（24軒）](https://kazokuoyado.com/articles/kyushu-family-onsen.html)
+- [東京・舞浜のベビー歓迎ホテル（6軒）](https://kazokuoyado.com/articles/tokyo-maihama-baby-hotels.html)
+- [沖縄の子連れリゾート（11軒）](https://kazokuoyado.com/articles/okinawa-baby-welcome-resort.html)
+
+## 対象客室の公式料金目安を確認した例（宿全体の最低料金ではありません）
+- [下呂温泉 水明館](https://kazokuoyado.com/hotel/gero-suimeikan.html)（岐阜県・下呂温泉）: 露天風呂付客室（臨川閣）・平日・2名1室 1泊81,400円〜（確認日: 2026-12-15）
+
+## 補足
+- 詳細インデックス: https://kazokuoyado.com/llms-full.txt
+- サイトマップ: https://kazokuoyado.com/sitemap.xml
+- 姉妹サイト: https://saunaoyado.com/（客室サウナ・貸切サウナ付き宿の専門図鑑）
+
+---
+
+## 全国86エリア一覧（施設数・条件内訳）
+- [箱根・湯河原](https://kazokuoyado.com/area/hakone.html)（23軒）: 部屋食・個室食19軒 / 客室露天15軒 / 貸切風呂12軒 / 離乳食9軒
+- [伊豆](https://kazokuoyado.com/area/izu.html)（16軒）: 部屋食・個室食13軒 / 客室露天13軒 / 貸切風呂4軒 / 離乳食6軒
+- [熱海](https://kazokuoyado.com/area/atami.html)（12軒）: 部屋食・個室食9軒 / 客室露天9軒 / 貸切風呂4軒 / 離乳食3軒
+- [那須・塩原](https://kazokuoyado.com/area/nasu.html)（14軒）: 部屋食・個室食12軒 / 客室露天8軒 / 貸切風呂5軒 / 離乳食3軒
+- [軽井沢・信州](https://kazokuoyado.com/area/karuizawa.html)（15軒）: 部屋食・個室食7軒 / 客室露天5軒 / 貸切風呂4軒 / 離乳食9軒
+- [草津・伊香保](https://kazokuoyado.com/area/kusatsu-ikaho.html)（16軒）: 部屋食・個室食14軒 / 客室露天11軒 / 貸切風呂10軒 / 離乳食1軒
+- [鬼怒川・日光](https://kazokuoyado.com/area/kinugawa-nikko.html)（4軒）: 部屋食・個室食4軒 / 客室露天3軒 / 貸切風呂2軒 / 離乳食1軒
+- [富士河口湖・石和](https://kazokuoyado.com/area/fuji-kawaguchiko.html)（6軒）: 部屋食・個室食6軒 / 客室露天6軒 / 貸切風呂1軒 / 離乳食1軒
+- [房総・鴨川](https://kazokuoyado.com/area/boso-kamogawa.html)（6軒）: 部屋食・個室食4軒 / 客室露天4軒 / 貸切風呂1軒 / 離乳食3軒
+- [下呂温泉](https://kazokuoyado.com/area/gero.html)（7軒）: 部屋食・個室食7軒 / 客室露天7軒 / 貸切風呂0軒 / 離乳食1軒
+- [加賀温泉郷](https://kazokuoyado.com/area/kaga.html)（5軒）: 部屋食・個室食4軒 / 客室露天4軒 / 貸切風呂1軒 / 離乳食2軒
+- [伊勢志摩・鳥羽](https://kazokuoyado.com/area/ise-toba.html)（3軒）: 部屋食・個室食3軒 / 客室露天3軒 / 貸切風呂0軒 / 離乳食1軒
+- [有馬温泉](https://kazokuoyado.com/area/arima.html)（8軒）: 部屋食・個室食8軒 / 客室露天7軒 / 貸切風呂0軒 / 離乳食2軒
+- [南紀白浜](https://kazokuoyado.com/area/shirahama.html)（7軒）: 部屋食・個室食3軒 / 客室露天2軒 / 貸切風呂2軒 / 離乳食0軒
+- [城崎・淡路島](https://kazokuoyado.com/area/kinosaki-awaji.html)（9軒）: 部屋食・個室食8軒 / 客室露天6軒 / 貸切風呂3軒 / 離乳食1軒
+- [道後温泉](https://kazokuoyado.com/area/dogo.html)（3軒）: 部屋食・個室食3軒 / 客室露天3軒 / 貸切風呂0軒 / 離乳食1軒
+- [別府温泉](https://kazokuoyado.com/area/beppu.html)（9軒）: 部屋食・個室食7軒 / 客室露天4軒 / 貸切風呂5軒 / 離乳食0軒
+- [湯布院温泉](https://kazokuoyado.com/area/yufuin.html)（5軒）: 部屋食・個室食5軒 / 客室露天5軒 / 貸切風呂0軒 / 離乳食0軒
+- [黒川・指宿・霧島・嬉野](https://kazokuoyado.com/area/kyushu-onsen.html)（9軒）: 部屋食・個室食9軒 / 客室露天8軒 / 貸切風呂3軒 / 離乳食0軒
+- [定山渓・登別・洞爺湖・十勝川](https://kazokuoyado.com/area/hokkaido-onsen.html)（7軒）: 部屋食・個室食6軒 / 客室露天6軒 / 貸切風呂0軒 / 離乳食2軒
+- [秋保・松島](https://kazokuoyado.com/area/akiu-matsushima.html)（3軒）: 部屋食・個室食3軒 / 客室露天2軒 / 貸切風呂2軒 / 離乳食1軒
+- [鎌倉・鶴巻](https://kazokuoyado.com/area/kamakura-tsurumaki.html)（2軒）: 部屋食・個室食2軒 / 客室露天1軒 / 貸切風呂0軒 / 離乳食2軒
+- [北摂・美作](https://kazokuoyado.com/area/hokusetsu-mimasaka.html)（2軒）: 部屋食・個室食2軒 / 客室露天2軒 / 貸切風呂2軒 / 離乳食0軒
+- [花巻・あつみ・いわき（東北）](https://kazokuoyado.com/area/tohoku-hanamaki-atsumi.html)（4軒）: 部屋食・個室食2軒 / 客室露天2軒 / 貸切風呂2軒 / 離乳食3軒
+- [姫路・東条湖](https://kazokuoyado.com/area/himeji-harima.html)（3軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂2軒 / 離乳食1軒
+- [みなかみ・越後](https://kazokuoyado.com/area/echigo-minakami.html)（6軒）: 部屋食・個室食3軒 / 客室露天2軒 / 貸切風呂4軒 / 離乳食3軒
+- [沖縄](https://kazokuoyado.com/area/okinawa.html)（7軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂2軒 / 離乳食3軒
+- [浜名湖・伊良湖](https://kazokuoyado.com/area/hamanako-irago.html)（2軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食2軒
+- [筑波山・つくば](https://kazokuoyado.com/area/tsukuba.html)（1軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食1軒
+- [下関・角島](https://kazokuoyado.com/area/shimonoseki-tsunoshima.html)（1軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食0軒
+- [戸倉上山田・昼神（信州）](https://kazokuoyado.com/area/shinshu-chikuma-hirugami.html)（6軒）: 部屋食・個室食4軒 / 客室露天2軒 / 貸切風呂4軒 / 離乳食2軒
+- [知床・ウトロ](https://kazokuoyado.com/area/shiretoko.html)（2軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食0軒
+- [旭川・東神楽・芦別](https://kazokuoyado.com/area/asahikawa-furano.html)（2軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂1軒 / 離乳食0軒
+- [新冠・日高](https://kazokuoyado.com/area/hidaka-niikappu.html)（1軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂1軒 / 離乳食1軒
+- [三陸・宮古（浄土ヶ浜）](https://kazokuoyado.com/area/sanriku-miyako.html)（1軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食1軒
+- [浅虫温泉（青森）](https://kazokuoyado.com/area/asamushi-aomori.html)（1軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂1軒 / 離乳食0軒
+- [会津・芦ノ牧温泉](https://kazokuoyado.com/area/aizu-ashinomaki.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂0軒 / 離乳食0軒
+- [奈良・榛原（宇陀）](https://kazokuoyado.com/area/nara-haibara.html)（1軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂1軒 / 離乳食0軒
+- [天橋立・宮津](https://kazokuoyado.com/area/amanohashidate-miyazu.html)（1軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食1軒
+- [石垣島・宮古島](https://kazokuoyado.com/area/ishigaki-miyako.html)（4軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食4軒
+- [富良野](https://kazokuoyado.com/area/furano.html)（1軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食1軒
+- [玉野・渋川（岡山）](https://kazokuoyado.com/area/tamano-setouchi.html)（1軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食1軒
+- [宮崎・シーガイア](https://kazokuoyado.com/area/miyazaki-seagaia.html)（1軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食1軒
+- [函館](https://kazokuoyado.com/area/hakodate.html)（1軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食1軒
+- [舞浜・新浦安（東京ベイ）](https://kazokuoyado.com/area/tokyo-bay-maihama.html)（4軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食1軒
+- [東京都心（芝公園・有明）](https://kazokuoyado.com/area/tokyo-city.html)（2軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂1軒 / 離乳食1軒
+- [高知・香北（アンパンマンミュージアム隣）](https://kazokuoyado.com/area/kochi-kahoku.html)（1軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食0軒
+- [京都市内](https://kazokuoyado.com/area/kyoto-city.html)（3軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食1軒
+- [名古屋](https://kazokuoyado.com/area/nagoya.html)（1軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食0軒
+- [盛岡・つなぎ温泉](https://kazokuoyado.com/area/morioka-tsunagi.html)（1軒）: 部屋食・個室食1軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食1軒
+- [札幌](https://kazokuoyado.com/area/sapporo.html)（2軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食1軒
+- [奈良市](https://kazokuoyado.com/area/nara-city.html)（1軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食0軒
+- [松山](https://kazokuoyado.com/area/matsuyama.html)（1軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂1軒 / 離乳食0軒
+- [さいたま・幸手（埼玉）](https://kazokuoyado.com/area/saitama.html)（2軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食0軒
+- [新大阪・神戸（六甲アイランド）](https://kazokuoyado.com/area/osaka-kobe.html)（2軒）: 部屋食・個室食0軒 / 客室露天0軒 / 貸切風呂0軒 / 離乳食0軒
+- [三朝温泉（鳥取）](https://kazokuoyado.com/area/misasa.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂1軒 / 離乳食0軒
+- [土湯温泉（福島）](https://kazokuoyado.com/area/tsuchiyu.html)（2軒）: 部屋食・個室食2軒 / 客室露天1軒 / 貸切風呂2軒 / 離乳食0軒
+- [宮島（広島）](https://kazokuoyado.com/area/miyajima.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂1軒 / 離乳食0軒
+- [玉造温泉（島根）](https://kazokuoyado.com/area/tamatsukuri.html)（3軒）: 部屋食・個室食3軒 / 客室露天1軒 / 貸切風呂3軒 / 離乳食0軒
+- [四万温泉（群馬）](https://kazokuoyado.com/area/shima.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂1軒 / 離乳食0軒
+- [湯の山温泉（三重）](https://kazokuoyado.com/area/yunoyama.html)（1軒）: 部屋食・個室食1軒 / 客室露天0軒 / 貸切風呂1軒 / 離乳食0軒
+- [天童温泉（山形）](https://kazokuoyado.com/area/tendo.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂0軒 / 離乳食1軒
+- [阿蘇内牧温泉（熊本）](https://kazokuoyado.com/area/aso-uchinomaki.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂1軒 / 離乳食0軒
+- [会津東山温泉（福島）](https://kazokuoyado.com/area/aizu-higashiyama.html)（2軒）: 部屋食・個室食2軒 / 客室露天1軒 / 貸切風呂2軒 / 離乳食0軒
+- [月岡・瀬波温泉（新潟）](https://kazokuoyado.com/area/niigata-tsukioka-senami.html)（2軒）: 部屋食・個室食2軒 / 客室露天1軒 / 貸切風呂1軒 / 離乳食0軒
+- [湯村温泉（兵庫）](https://kazokuoyado.com/area/yumura.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂1軒 / 離乳食1軒
+- [おごと温泉（滋賀）](https://kazokuoyado.com/area/ogoto.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂1軒 / 離乳食0軒
+- [長門湯本温泉（山口）](https://kazokuoyado.com/area/nagato-yumoto.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂0軒 / 離乳食0軒
+- [奥飛騨温泉郷（岐阜）](https://kazokuoyado.com/area/okuhida.html)（1軒）: 部屋食・個室食1軒 / 客室露天0軒 / 貸切風呂1軒 / 離乳食0軒
+- [上諏訪温泉（長野）](https://kazokuoyado.com/area/kamisuwa.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂1軒 / 離乳食1軒
+- [浅間温泉（長野）](https://kazokuoyado.com/area/matsumoto-asama.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂1軒 / 離乳食0軒
+- [湯田中温泉（長野）](https://kazokuoyado.com/area/yudanaka.html)（1軒）: 部屋食・個室食1軒 / 客室露天0軒 / 貸切風呂1軒 / 離乳食0軒
+- [あわら温泉（福井）](https://kazokuoyado.com/area/awara.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂0軒 / 離乳食0軒
+- [甲府・湯村温泉（山梨）](https://kazokuoyado.com/area/kofu-yumura.html)（2軒）: 部屋食・個室食2軒 / 客室露天1軒 / 貸切風呂1軒 / 離乳食0軒
+- [越後湯沢温泉（新潟）](https://kazokuoyado.com/area/echigo-yuzawa.html)（2軒）: 部屋食・個室食2軒 / 客室露天2軒 / 貸切風呂1軒 / 離乳食0軒
+- [飛騨高山温泉（岐阜）](https://kazokuoyado.com/area/hida-takayama.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂1軒 / 離乳食0軒
+- [焼津温泉（静岡）](https://kazokuoyado.com/area/yaizu.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂1軒 / 離乳食0軒
+- [かみのやま温泉（山形）](https://kazokuoyado.com/area/kaminoyama.html)（2軒）: 部屋食・個室食2軒 / 客室露天1軒 / 貸切風呂2軒 / 離乳食0軒
+- [南紀勝浦温泉（和歌山）](https://kazokuoyado.com/area/nachikatsuura.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂1軒 / 離乳食0軒
+- [宇奈月温泉（富山）](https://kazokuoyado.com/area/unazuki-kurobe.html)（1軒）: 部屋食・個室食1軒 / 客室露天0軒 / 貸切風呂1軒 / 離乳食0軒
+- [磐梯熱海温泉（福島）](https://kazokuoyado.com/area/bandai-atami.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂1軒 / 離乳食0軒
+- [蒲郡・西浦温泉（愛知）](https://kazokuoyado.com/area/gamagori-nishiura.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂1軒 / 離乳食1軒
+- [岩室・湯田上温泉（新潟）](https://kazokuoyado.com/area/niigata-iwamuro-yudagami.html)（2軒）: 部屋食・個室食2軒 / 客室露天2軒 / 貸切風呂2軒 / 離乳食0軒
+- [湯の花温泉（京都）](https://kazokuoyado.com/area/yunohana-kameoka.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂0軒 / 離乳食0軒
+- [和倉温泉（石川）](https://kazokuoyado.com/area/wakura-nanao.html)（2軒）: 部屋食・個室食2軒 / 客室露天1軒 / 貸切風呂2軒 / 離乳食1軒
+- [老神温泉（群馬）](https://kazokuoyado.com/area/oigami.html)（1軒）: 部屋食・個室食1軒 / 客室露天1軒 / 貸切風呂1軒 / 離乳食0軒
