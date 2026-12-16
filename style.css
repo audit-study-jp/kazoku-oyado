@@ -1077,3 +1077,134 @@ table.compare.quick .tbl-cta-stack { flex-direction: row; flex-wrap: wrap; }
   .photo-spotlight__item { padding: 14px 12px; }
   .filter-box { padding: 16px 14px; }
 }
+
+/* === UX/CVR Enhancement Patch (Non-destructive: zero href/VC changes) === */
+
+/* 1. Prioritize domestic family OTAs (Rakuten -> Jalan -> JTB -> Agoda) */
+.cta-buttons .cta-btn-rakuten { order: 1; }
+.cta-buttons .cta-btn-vc[href*="jalan.net"] { order: 2; }
+.cta-buttons .cta-btn-vc[href*="jtb.co.jp"] { order: 3; }
+.cta-buttons .cta-btn-vc { order: 4; }
+.cta-buttons .cta-btn-official { order: 4; }
+.cta-buttons .cta-btn-agoda {
+  order: 5;
+  opacity: 0.92;
+}
+
+.tbl-cta-stack .tbl-cta.rakuten { order: 1; }
+.tbl-cta-stack .tbl-cta.vc[href*="jalan.net"] { order: 2; }
+.tbl-cta-stack .tbl-cta.vc[href*="jtb.co.jp"] { order: 3; }
+.tbl-cta-stack .tbl-cta.vc { order: 4; }
+.tbl-cta-stack .tbl-cta:not(.rakuten):not(.vc):not(.sub):not(.closed-info) { order: 5; }
+
+.cta-choice-hint {
+  margin: 10px 0 4px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: rgba(255, 253, 249, 0.12);
+  border: 1px solid rgba(249, 241, 214, 0.28);
+  color: #f9f1d6;
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+
+/* 2. Comparison table CTA 44px touch target */
+table.compare .tbl-cta,
+.tbl-cta {
+  min-height: 44px !important;
+  padding: 8px 14px;
+  box-sizing: border-box;
+}
+
+/* 3. Search pagination load-more button */
+.kazoku-load-more-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 0 12px;
+}
+
+.kazoku-load-more-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 10px 24px;
+  border-radius: 999px;
+  border: 1.5px solid var(--accent, #235d52);
+  background: #fffdf9;
+  color: var(--accent, #235d52);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.kazoku-load-more-btn:hover {
+  background: var(--accent, #235d52);
+  color: #fffdf9;
+}
+
+.kazoku-load-more-meta {
+  font-size: 13px;
+  color: #5c6a70;
+  margin: 0;
+}
+
+/* 4. Mobile 375px+: prevent iOS auto-zoom (select/input >=16px) & sticky jump bar */
+.hotel-sticky-jump {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  select,
+  input[type="text"],
+  input[type="search"],
+  input[type="number"] {
+    font-size: 16px !important;
+    min-height: 44px;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+  }
+
+  .hotel-sticky-jump {
+    display: block;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 90;
+    padding: 8px 14px calc(8px + env(safe-area-inset-bottom));
+    background: rgba(255, 253, 249, 0.96);
+    border-top: 1px solid rgba(35, 93, 82, 0.16);
+    box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.1);
+    transition: transform 0.2s ease, opacity 0.2s ease;
+  }
+
+  .hotel-sticky-jump.is-hidden {
+    transform: translateY(110%);
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .hotel-sticky-jump-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 46px;
+    border-radius: 10px;
+    background: #b92c25;
+    color: #fffdf9;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    box-sizing: border-box;
+  }
+
+  body.has-hotel-sticky {
+    padding-bottom: 72px;
+  }
+}

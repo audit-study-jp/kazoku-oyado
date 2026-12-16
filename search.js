@@ -1,4 +1,4 @@
-/* かぞくお宿 6軸クライアント即時絞り込み (search.js) */
+/* かぞくお宿 6軸クライアント即時絞り込み + 初期20件軽量化ページネーション (search.js) */
 (function () {
   "use strict";
 
@@ -21,6 +21,38 @@
     var countEl = document.getElementById("f-count");
     var emptyEl = document.getElementById("f-empty");
 
+    var PAGE_SIZE = 20;
+    var visibleLimit = PAGE_SIZE;
+    var lastMatched = [];
+
+    // Create load-more container right after #kazoku-results
+    var loadMoreWrap = document.getElementById("kazoku-load-more-wrap");
+    if (!loadMoreWrap) {
+      loadMoreWrap = document.createElement("div");
+      loadMoreWrap.id = "kazoku-load-more-wrap";
+      loadMoreWrap.className = "kazoku-load-more-wrap";
+      loadMoreWrap.hidden = true;
+      var meta = document.createElement("p");
+      meta.id = "kazoku-load-more-meta";
+      meta.className = "kazoku-load-more-meta";
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.id = "kazoku-load-more-btn";
+      btn.className = "kazoku-load-more-btn";
+      loadMoreWrap.appendChild(meta);
+      loadMoreWrap.appendChild(btn);
+      if (list.parentNode) {
+        list.parentNode.insertBefore(loadMoreWrap, list.nextSibling);
+      }
+      btn.addEventListener("click", function () {
+        visibleLimit += PAGE_SIZE;
+        renderVisibleSlice();
+      });
+    }
+
+    var loadMoreMeta = document.getElementById("kazoku-load-more-meta");
+    var loadMoreBtn = document.getElementById("kazoku-load-more-btn");
+
     // URLクエリ反映
     var params = new URLSearchParams(window.location.search);
     if (params.get("area") && elArea) elArea.value = params.get("area");
@@ -33,6 +65,27 @@
     if (params.get("threegen") === "1" && elThreeGen) elThreeGen.checked = true;
     if (params.get("wb") === "1" && elWelcomeBaby) elWelcomeBaby.checked = true;
 
+    function renderVisibleSlice() {
+      var total = lastMatched.length;
+      var shownCount = 0;
+      for (var i = 0; i < lastMatched.length; i += 1) {
+        var shouldShow = i < visibleLimit;
+        lastMatched[i].hidden = !shouldShow;
+        if (shouldShow) shownCount += 1;
+      }
+      var remaining = Math.max(0, total - shownCount);
+      if (loadMoreWrap) {
+        loadMoreWrap.hidden = remaining <= 0;
+      }
+      if (loadMoreMeta && remaining > 0) {
+        loadMoreMeta.textContent = "全" + total + "件中 " + shownCount + "件を表示中";
+      }
+      if (loadMoreBtn && remaining > 0) {
+        var nextStep = Math.min(PAGE_SIZE, remaining);
+        loadMoreBtn.textContent = "条件に合う宿をさらに" + nextStep + "件表示（残り" + remaining + "件）";
+      }
+    }
+
     function applyFilter() {
       var area = elArea ? elArea.value : "all";
       var hub = elHub ? elHub.value : "all";
@@ -44,7 +97,9 @@
       var onlyThreeGen = elThreeGen ? elThreeGen.checked : false;
       var onlyWB = elWelcomeBaby ? elWelcomeBaby.checked : false;
 
-      var shown = 0;
+      visibleLimit = PAGE_SIZE;
+      lastMatched = [];
+
       cards.forEach(function (card) {
         var ok = true;
         if (area !== "all" && card.dataset.area !== area) ok = false;
@@ -67,12 +122,16 @@
           var hay = (card.dataset.searchText || "").toLowerCase();
           if (hay.indexOf(q) === -1) ok = false;
         }
-        card.hidden = !ok;
-        if (ok) shown += 1;
+        if (ok) {
+          lastMatched.push(card);
+        } else {
+          card.hidden = true;
+        }
       });
 
-      if (countEl) countEl.textContent = String(shown);
-      if (emptyEl) emptyEl.hidden = shown > 0;
+      renderVisibleSlice();
+      if (countEl) countEl.textContent = String(lastMatched.length);
+      if (emptyEl) emptyEl.hidden = lastMatched.length > 0;
     }
 
     form.addEventListener("input", applyFilter);
