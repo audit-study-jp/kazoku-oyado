@@ -379,6 +379,7 @@ p { margin: 10px 0; }
 .badge.sage { background: var(--sage-soft); color: var(--sage); }
 .badge.gold { background: var(--gold-soft); color: var(--gold); }
 .badge.photo { background: #e8f1f4; color: var(--accent-deep); border: 1px solid #b8d3dc; }
+.badge.closed { background: #fdecea; color: #8f241c; border: 1px solid #e4a9a3; }
 .tbl-photo-badge {
   display: inline-block;
   margin-top: 4px;
@@ -390,6 +391,60 @@ p { margin: 10px 0; }
   background: #e8f1f4;
   color: var(--accent-deep);
   border: 1px solid #b8d3dc;
+}
+.tbl-closed-badge {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.55;
+  background: #fdecea;
+  color: #8f241c;
+  border: 1px solid #e4a9a3;
+}
+.card.card-closed {
+  background: #fcfaf7;
+  border-color: #e4c2be;
+}
+.closed-inline { color: #8f241c; }
+.closure-banner {
+  background: #fdf3f1;
+  border: 1.5px solid #d98c84;
+  border-left: 5px solid #a82c24;
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin: 16px 0 22px;
+  box-shadow: var(--shadow);
+}
+.closure-banner__kicker {
+  font-size: 12px;
+  font-weight: 700;
+  color: #8f241c;
+  letter-spacing: .06em;
+  margin: 0 0 4px;
+}
+.closure-banner__title {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 700;
+  color: #5e1813;
+  line-height: 1.45;
+  margin: 0 0 8px;
+}
+.closure-banner__body {
+  font-size: 14px;
+  color: #3a2321;
+  line-height: 1.75;
+  margin: 0 0 8px;
+}
+.closure-banner__body a { color: #8f241c; font-weight: 700; }
+.closure-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
 }
 .photo-spotlight {
   background: var(--surface);
@@ -523,6 +578,79 @@ table.compare tr:nth-child(even) td { background: #fbf8f1; }
   color: var(--accent-deep);
   margin: 12px 0;
 }
+.fv-mini-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background: #f4f8f7;
+  border: 1.5px solid #9ec2bd;
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin: 14px 0 12px;
+  box-shadow: 0 6px 16px -12px rgba(17, 57, 52, .35);
+}
+.fv-mini-cta-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.fv-mini-cta-kicker {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--accent-deep);
+}
+.fv-mini-cta-sub {
+  font-size: 12px;
+  color: #415956;
+  line-height: 1.45;
+}
+.fv-mini-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: var(--accent-deep);
+  color: #fffdf9;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 8px 18px -10px rgba(17, 57, 52, .55);
+}
+.fv-mini-cta-btn:hover { background: var(--accent); color: #fff; }
+.cta-btn-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.25;
+  padding: 2px 7px;
+  border-radius: 999px;
+  margin-right: 7px;
+  vertical-align: middle;
+  background: rgba(17, 57, 52, .12);
+  color: inherit;
+}
+.cta-btn-rakuten .cta-btn-tag {
+  background: rgba(255, 253, 249, .2);
+  color: #fffdf9;
+}
+.cta-btn-vc .cta-btn-tag {
+  background: rgba(44, 29, 7, .12);
+  color: #2c1d07;
+}
+.plan-check-mini {
+  display: block;
+  margin-top: 4px;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: #214e47;
+  font-weight: 500;
+}
 .cta-box {
   background: linear-gradient(155deg, var(--accent-deep) 0%, var(--accent) 100%);
   border-radius: 16px;
@@ -649,6 +777,59 @@ table.compare tr:nth-child(even) td { background: #fbf8f1; }
 .tbl-cta.sub:hover { background: var(--wood-deep); color: #fff; }
 .tbl-cta.vc { background: #235d52; }
 .tbl-cta.vc:hover { background: var(--accent-deep); color: #fff; }
+.tbl-cta.closed-info { background: #5c6a70; }
+.tbl-cta.closed-info:hover { background: #3f4b50; color: #fff; }
+.tbl-closed-note {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #8f241c;
+  line-height: 1.45;
+}
+.cta-box.cta-box-closed {
+  background: linear-gradient(155deg, #3c4347 0%, #52595e 100%);
+  border: 1px solid #6b7378;
+  border-top: 4px solid #d98c84;
+}
+.cta-season.closed-pill {
+  background: rgba(253, 236, 234, .18);
+  border-color: rgba(244, 180, 174, .65);
+  color: #fdecea;
+}
+.cta-btn-alt-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  background: #fffdf9;
+  color: var(--accent-deep);
+  border: 1.5px solid #fffdf9;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14.5px;
+  padding: 11px 22px;
+  border-radius: 999px;
+  box-shadow: 0 8px 18px -10px rgba(0, 0, 0, .4);
+}
+.cta-btn-alt-primary:hover { background: var(--accent-soft); border-color: var(--accent-soft); color: var(--accent-deep); }
+.cta-btn-alt-area {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  background: #f5e6c8;
+  color: #2c1d07;
+  border: 1.5px solid #e6cb94;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14.5px;
+  padding: 11px 22px;
+  border-radius: 999px;
+  box-shadow: 0 8px 18px -10px rgba(0, 0, 0, .4);
+}
+.cta-btn-alt-area:hover { background: #ebd4a5; border-color: #d9ba7b; color: #1f1304; }
+.cta-box-closed .cta-sub-note a { color: #f5e6c8; font-weight: 700; }
+.cta-box-closed .cta-sub-note a:hover { color: #fff; }
 
 /* ---------- 冬休み・年末年始案内 / 姉妹サイト導線 ---------- */
 .season-banner {
@@ -855,13 +1036,19 @@ table.compare.quick .tbl-cta-stack { flex-direction: row; flex-wrap: wrap; }
     width: auto;
     grid-template-columns: 1fr;
   }
-  .btn, .cta-btn-rakuten, .cta-btn-agoda, .cta-btn-vc, .cta-btn-official {
+  .btn, .cta-btn-rakuten, .cta-btn-agoda, .cta-btn-vc, .cta-btn-official, .cta-btn-alt-primary, .cta-btn-alt-area {
     min-height: 44px;
     text-align: center;
     white-space: normal;
   }
   .cta-buttons { flex-direction: column; }
   .cta-buttons a { width: 100%; }
+  .fv-mini-cta { flex-direction: column; align-items: stretch; padding: 12px 14px; gap: 10px; }
+  .fv-mini-cta-btn { width: 100%; min-height: 48px; white-space: normal; text-align: center; }
+  .closure-banner { padding: 15px 14px; }
+  .closure-banner__title { font-size: 16.5px; }
+  .closure-banner__actions { flex-direction: column; }
+  .closure-banner__actions a { width: 100%; }
   table.spec, table.spec tbody, table.spec tr, table.spec th, table.spec td {
     display: block;
     width: 100%;
