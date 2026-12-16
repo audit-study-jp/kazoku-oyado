@@ -562,6 +562,34 @@ table.compare tr:nth-child(even) td { background: #fbf8f1; }
   border-radius: 999px;
 }
 .cta-btn-agoda:hover { background: var(--wood-soft); color: var(--wood-deep); }
+.cta-btn-vc {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  background: #f5e6c8;
+  color: #2c1d07;
+  border: 1.5px solid #e6cb94;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14.5px;
+  padding: 11px 22px;
+  border-radius: 999px;
+  box-shadow: 0 8px 18px -10px rgba(0, 0, 0, .4);
+}
+.cta-btn-vc:hover { background: #ebd4a5; border-color: #d9ba7b; color: #1f1304; }
+.cta-fallback-note {
+  background: rgba(255, 253, 249, .12);
+  border-left: 3px solid #f5e6c8;
+  border-radius: 8px;
+  padding: 9px 13px;
+  margin: 10px 0 6px;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: #fffdf9;
+}
+.cta-fallback-note a { color: #f5e6c8; font-weight: 700; text-decoration: underline; }
+.cta-fallback-note a:hover { color: #fff; }
 .cta-btn-official {
   display: inline-flex;
   align-items: center;
@@ -619,6 +647,8 @@ table.compare tr:nth-child(even) td { background: #fbf8f1; }
 .tbl-cta.rakuten:hover { background: #96211b; color: #fff; }
 .tbl-cta.sub { background: var(--wood); }
 .tbl-cta.sub:hover { background: var(--wood-deep); color: #fff; }
+.tbl-cta.vc { background: #235d52; }
+.tbl-cta.vc:hover { background: var(--accent-deep); color: #fff; }
 
 /* ---------- 冬休み・年末年始案内 / 姉妹サイト導線 ---------- */
 .season-banner {
@@ -825,7 +855,7 @@ table.compare.quick .tbl-cta-stack { flex-direction: row; flex-wrap: wrap; }
     width: auto;
     grid-template-columns: 1fr;
   }
-  .btn, .cta-btn-rakuten, .cta-btn-agoda, .cta-btn-official {
+  .btn, .cta-btn-rakuten, .cta-btn-agoda, .cta-btn-vc, .cta-btn-official {
     min-height: 44px;
     text-align: center;
     white-space: normal;
