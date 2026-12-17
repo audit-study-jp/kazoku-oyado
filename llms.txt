@@ -7,10 +7,10 @@
 - 食事形式（部屋食・個室食）: 211軒（夕朝部屋食 42軒／夕食部屋食 67軒／個室食 102軒）
 - お風呂（客室露天・貸切風呂）: 233軒（客室露天風呂 171軒／貸切風呂 115軒／両方 54軒）
 - 離乳食対応（メニュー・市販品・温め）: 85軒
-- ベビー備品確認済: 139軒
+- ベビー備品確認済: 138軒
 - 宿泊定員確認済: 108軒（うち三世代1室可 87軒）
 - 公式基本料金確認済: 6軒（最新料金・空室は各予約サイト・公式サイトで要確認）
-- 施設許諾の公式写真ギャラリー（個別紹介ページ内限定）: 3軒（計13枚）
+- 施設許諾の公式写真ギャラリー（個別紹介ページ内限定）: 4軒（計17枚）
 - 予約導線（確認済みOTA）: 営業中施設を中心に公式サイト・Agoda・JTB・じゃらんnet（VC確認済297軒）・楽天トラベルへ案内（休館・休業施設は通常予約CTAを停止）
 - 最終確認日: 2026-12-14
 
@@ -21,7 +21,7 @@
 - [掲載基準・6軸一次確認ルール](https://kazokuoyado.com/standards.html): 大人専用宿除外ルール・安全免責
 
 ## 主要な目的別・季節別特集
-- [公式写真で確認できる子連れ温泉宿（3軒）](https://kazokuoyado.com/articles/official-photo-family-onsen.html)
+- [公式写真で確認できる子連れ温泉宿（4軒）](https://kazokuoyado.com/articles/official-photo-family-onsen.html)
 - [年末年始・冬休みの家族旅行](https://kazokuoyado.com/articles/nenmatsu-nenshi-family-onsen.html)
 - [1月の三連休・2月の祝日と週末](https://kazokuoyado.com/articles/winter-jan-feb-family-onsen.html)
 - [春休み（3〜4月）の子連れ温泉宿](https://kazokuoyado.com/articles/spring-break-family-onsen.html)
@@ -30,7 +30,7 @@
 - [部屋食・個室食の子連れ宿（211軒）](https://kazokuoyado.com/articles/in-room-both-dining-ryokan.html)
 - [赤ちゃんの温泉デビュー（221軒）](https://kazokuoyado.com/articles/welcome-baby-and-babygoods.html)
 - [露天風呂付き客室・貸切風呂の宿（233軒）](https://kazokuoyado.com/articles/room-open-air-and-private-bath-family.html)
-- [キッズスペースのある宿（41軒）](https://kazokuoyado.com/articles/kids-space-family-ryokan.html)
+- [キッズスペースのある宿（42軒）](https://kazokuoyado.com/articles/kids-space-family-ryokan.html)
 - [離乳食に対応した宿（85軒）](https://kazokuoyado.com/articles/baby-food-onsen-ryokan.html)
 - [離れ・ヴィラの子連れ宿（22軒）](https://kazokuoyado.com/articles/hanare-villa-family-onsen.html)
 - [車なしで行ける子連れ宿（182軒）](https://kazokuoyado.com/articles/station-shuttle-family-onsen.html)
@@ -52,9 +52,10 @@
 - [東京・舞浜のベビー歓迎ホテル（6軒）](https://kazokuoyado.com/articles/tokyo-maihama-baby-hotels.html)
 - [沖縄の子連れリゾート（11軒）](https://kazokuoyado.com/articles/okinawa-baby-welcome-resort.html)
 
-## 公式写真ギャラリー公開済みの宿（個別ページ内限定・3軒・計13枚）
+## 公式写真ギャラリー公開済みの宿（個別ページ内限定・4軒・計17枚）
 - [那須温泉 山楽](https://kazokuoyado.com/hotel/nasu-sanraku.html)（那須・塩原・那須湯本）: 公式写真5枚（外観・玄関・客室（特別和洋室「ふよう」）・客室露天風呂（「カトレア」）・自家源泉大露天風呂・お食事（会席料理一例））
 - [熱海・網代温泉 網代観光ホテル](https://kazokuoyado.com/hotel/atami-ajiro-kanko.html)（熱海・網代温泉（熱海市下多賀））: 公式写真4枚（客室（オーシャンビュー和室）・無料貸切露天風呂（網代湾眺望）・お部屋食（海鮮会席料理一例）・お子様ランチ（幼児向け夕食一例））
+- [花巻温泉郷 新鉛温泉 結びの宿 愛隣館](https://kazokuoyado.com/hotel/hanamaki-airinkan.html)（花巻・あつみ・いわき（東北）・花巻温泉郷・新鉛温泉）: 公式写真4枚（客室（花かんむり温泉露天風呂付客室・ウェルカムベビー認定ルーム）・貸切風呂「ちゃっぷん」（ベビーバス・ベビーチェア完備）・キッズスペース（4F 木育広場「月ちゃん・花ちゃん」）・月齢別無料離乳食（夕食時プラン特典・別注））
 - [城崎温泉 心の宿 三國屋](https://kazokuoyado.com/hotel/kinosaki-mikuniya.html)（城崎・淡路島・城崎温泉）: 公式写真4枚（外観・玄関・客室（和室）・貸切温泉・季節限定カニ会席料理（11月7日〜3月末））
 
 ## 公式基本料金を確認済みの宿（2名1室目安）
