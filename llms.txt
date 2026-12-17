@@ -10,16 +10,18 @@
 - ベビー備品確認済: 139軒
 - 宿泊定員確認済: 108軒（うち三世代1室可 87軒）
 - 公式基本料金確認済: 6軒（最新料金・空室は各予約サイト・公式サイトで要確認）
+- 施設許諾の公式写真ギャラリー（個別紹介ページ内限定）: 3軒（計13枚）
 - 予約導線（確認済みOTA）: 営業中施設を中心に公式サイト・Agoda・JTB・じゃらんnet（VC確認済297軒）・楽天トラベルへ案内（休館・休業施設は通常予約CTAを停止）
 - 最終確認日: 2026-12-14
 
 ## 主要ページ
 - [トップページ](https://kazokuoyado.com/): 全国86エリア・全300軒のクイック検索と特集入口
 - [6軸絞り込み検索](https://kazokuoyado.com/search/): エリア・発地圏・食事・温泉・料金確認・備品キーワード検索
-- [特集・比較記事一覧](https://kazokuoyado.com/articles/): 目的別・エリア別・季節別の比較記事全28本
+- [特集・比較記事一覧](https://kazokuoyado.com/articles/): 目的別・エリア別・季節別の比較記事全29本
 - [掲載基準・6軸一次確認ルール](https://kazokuoyado.com/standards.html): 大人専用宿除外ルール・安全免責
 
 ## 主要な目的別・季節別特集
+- [公式写真で確認できる子連れ温泉宿（3軒）](https://kazokuoyado.com/articles/official-photo-family-onsen.html)
 - [年末年始・冬休みの家族旅行](https://kazokuoyado.com/articles/nenmatsu-nenshi-family-onsen.html)
 - [1月の三連休・2月の祝日と週末](https://kazokuoyado.com/articles/winter-jan-feb-family-onsen.html)
 - [春休み（3〜4月）の子連れ温泉宿](https://kazokuoyado.com/articles/spring-break-family-onsen.html)
@@ -49,6 +51,11 @@
 - [九州の子連れ宿（24軒）](https://kazokuoyado.com/articles/kyushu-family-onsen.html)
 - [東京・舞浜のベビー歓迎ホテル（6軒）](https://kazokuoyado.com/articles/tokyo-maihama-baby-hotels.html)
 - [沖縄の子連れリゾート（11軒）](https://kazokuoyado.com/articles/okinawa-baby-welcome-resort.html)
+
+## 公式写真ギャラリー公開済みの宿（個別ページ内限定・3軒・計13枚）
+- [那須温泉 山楽](https://kazokuoyado.com/hotel/nasu-sanraku.html)（那須・塩原・那須湯本）: 公式写真5枚（外観・玄関・客室（特別和洋室「ふよう」）・客室露天風呂（「カトレア」）・自家源泉大露天風呂・お食事（会席料理一例））
+- [熱海・網代温泉 網代観光ホテル](https://kazokuoyado.com/hotel/atami-ajiro-kanko.html)（熱海・網代温泉（熱海市下多賀））: 公式写真4枚（客室（オーシャンビュー和室）・無料貸切露天風呂（網代湾眺望）・お部屋食（海鮮会席料理一例）・お子様ランチ（幼児向け夕食一例））
+- [城崎温泉 心の宿 三國屋](https://kazokuoyado.com/hotel/kinosaki-mikuniya.html)（城崎・淡路島・城崎温泉）: 公式写真4枚（外観・玄関・客室（和室）・貸切温泉・季節限定カニ会席料理（11月7日〜3月末））
 
 ## 公式基本料金を確認済みの宿（2名1室目安）
 - [富士河口湖温泉 富士レークホテル](https://kazokuoyado.com/hotel/kawaguchiko-fujilake.html)（山梨県・富士河口湖温泉）: 1泊37,400円〜（確認日: 2026-12-12）
