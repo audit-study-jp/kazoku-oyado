@@ -1078,34 +1078,109 @@ table.compare.quick .tbl-cta-stack { flex-direction: row; flex-wrap: wrap; }
   .filter-box { padding: 16px 14px; }
 }
 
-/* === UX/CVR Enhancement Patch (Non-destructive: zero href/VC changes) === */
+/* === UX/CVR Enhancement Patch (Non-destructive: zero href/VC/moshimo/A8 changes) === */
 
-/* 1. Prioritize domestic family OTAs (Rakuten -> Jalan -> JTB -> Agoda) */
-.cta-buttons .cta-btn-rakuten { order: 1; }
-.cta-buttons .cta-btn-vc[href*="jalan.net"] { order: 2; }
-.cta-buttons .cta-btn-vc[href*="jtb.co.jp"] { order: 3; }
-.cta-buttons .cta-btn-vc { order: 4; }
-.cta-buttons .cta-btn-official { order: 4; }
-.cta-buttons .cta-btn-agoda {
-  order: 5;
-  opacity: 0.92;
+/* 1. Revenue-optimized OTA hierarchy: JTB (high EPC / Web completion) -> Jalan -> Agoda (4%) -> Rakuten (point/sub) */
+.cta-buttons .cta-btn-vc[href*="jtb.co.jp"] {
+  order: 1;
+  background: #b92c25;
+  color: #fffdf9;
+  border-color: #b92c25;
+  box-shadow: 0 10px 22px -10px rgba(0, 0, 0, 0.5);
+}
+.cta-buttons .cta-btn-vc[href*="jtb.co.jp"]:hover {
+  background: #96211b;
+  border-color: #96211b;
+  color: #fff;
+}
+.cta-buttons .cta-btn-vc[href*="jtb.co.jp"] .cta-btn-tag {
+  background: rgba(255, 253, 249, 0.22);
+  color: #fffdf9;
 }
 
-.tbl-cta-stack .tbl-cta.rakuten { order: 1; }
+.cta-buttons .cta-btn-vc[href*="jalan.net"] {
+  order: 2;
+  background: #f5e6c8;
+  color: #2c1d07;
+  border-color: #e6cb94;
+}
+.cta-buttons .cta-btn-vc[href*="jalan.net"]:hover {
+  background: #ebd4a5;
+  border-color: #d9ba7b;
+  color: #1f1304;
+}
+
+.cta-buttons .cta-btn-agoda {
+  order: 3;
+  opacity: 1;
+  background: #fffdf9;
+  color: var(--accent-deep);
+  border: 1.5px solid #d5e4df;
+  box-shadow: 0 8px 18px -10px rgba(0, 0, 0, 0.35);
+}
+.cta-buttons .cta-btn-agoda:hover {
+  background: var(--wood-soft);
+  color: var(--wood-deep);
+  border-color: #cbb892;
+}
+
+.cta-buttons .cta-btn-rakuten {
+  order: 4;
+  background: rgba(255, 253, 249, 0.14);
+  color: #fffdf9;
+  border: 1.5px solid rgba(255, 253, 249, 0.72);
+  box-shadow: none;
+}
+.cta-buttons .cta-btn-rakuten:hover {
+  background: rgba(255, 253, 249, 0.24);
+  border-color: #fffdf9;
+  color: #fff;
+}
+.cta-buttons .cta-btn-rakuten .cta-btn-tag {
+  background: rgba(255, 253, 249, 0.2);
+  color: #fffdf9;
+}
+
+.cta-buttons .cta-btn-vc { order: 5; }
+.cta-buttons .cta-btn-official { order: 6; }
+
+/* Comparison tables: align OTA priority with high-EPC order (JTB -> Jalan -> Agoda -> Rakuten) */
+.tbl-cta-stack .tbl-cta.vc[href*="jtb.co.jp"] {
+  order: 1;
+  background: #b92c25;
+  color: #fffdf9;
+  border-color: #b92c25;
+}
+.tbl-cta-stack .tbl-cta.vc[href*="jtb.co.jp"]:hover {
+  background: #96211b;
+  color: #fff;
+}
 .tbl-cta-stack .tbl-cta.vc[href*="jalan.net"] { order: 2; }
-.tbl-cta-stack .tbl-cta.vc[href*="jtb.co.jp"] { order: 3; }
-.tbl-cta-stack .tbl-cta.vc { order: 4; }
-.tbl-cta-stack .tbl-cta:not(.rakuten):not(.vc):not(.sub):not(.closed-info) { order: 5; }
+.tbl-cta-stack .tbl-cta:not(.rakuten):not(.vc):not(.sub):not(.closed-info) { order: 3; }
+.tbl-cta-stack .tbl-cta.rakuten {
+  order: 4;
+  background: #fffdf9;
+  color: #8f241c;
+  border: 1.5px solid #d98c84;
+}
+.tbl-cta-stack .tbl-cta.rakuten:hover {
+  background: #fdecea;
+  color: #741b15;
+}
+.tbl-cta-stack .tbl-cta.vc { order: 5; }
 
 .cta-choice-hint {
-  margin: 10px 0 4px;
-  padding: 8px 12px;
+  margin: 10px 0 6px;
+  padding: 9px 13px;
   border-radius: 8px;
-  background: rgba(255, 253, 249, 0.12);
-  border: 1px solid rgba(249, 241, 214, 0.28);
-  color: #f9f1d6;
+  background: rgba(255, 253, 249, 0.14);
+  border: 1px solid rgba(249, 241, 214, 0.36);
+  color: #fffdf9;
   font-size: 12.5px;
-  line-height: 1.55;
+  line-height: 1.6;
+}
+.cta-choice-hint strong {
+  color: #f9e4a8;
 }
 
 /* 2. Comparison table CTA 44px touch target */
