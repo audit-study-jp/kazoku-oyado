@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>かぞくお宿 更新情報</title>
+  <link>https://kazokuoyado.com/</link>
+  <atom:link href="https://kazokuoyado.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>赤ちゃん連れ・三世代向け温泉宿図鑑「かぞくお宿」の更新履歴</description>
+  <language>ja</language>
+  <item>
+    <title>デザイン・視認性・検索機能・スマホ表示を全面改善</title>
+    <link>https://kazokuoyado.com/updates.html</link>
+    <guid isPermaLink="false">https://kazokuoyado.com/updates/2026-12-19-929acc49</guid>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+    <description>トップページの整理、検索条件のURL反映・並び替え・ひらがな検索、お気に入り比較、写真拡大表示、404・更新履歴・エリア一覧ページを整備しました。</description>
+  </item>
+  <item>
+    <title>春休み・GW早割 子連れ温泉宿20選の特集を追加</title>
+    <link>https://kazokuoyado.com/updates.html</link>
+    <guid isPermaLink="false">https://kazokuoyado.com/updates/2026-12-18-e46ffb07</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    <description>0〜2歳赤ちゃん歓迎・部屋食・貸切風呂・キッズスペースの4目的別に20軒を比較する特集を公開しました。</description>
+  </item>
+  <item>
+    <title>栃木（那須・鬼怒川・日光・塩原）18軒のエリア特集を追加</title>
+    <link>https://kazokuoyado.com/updates.html</link>
+    <guid isPermaLink="false">https://kazokuoyado.com/updates/2026-12-18-ef27219a</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    <description>栃木県内の赤ちゃん連れ・三世代向け温泉宿18軒を比較する特集ページを追加しました。</description>
+  </item>
+  <item>
+    <title>掲載施設リストの整理・最新化</title>
+    <link>https://kazokuoyado.com/updates.html</link>
+    <guid isPermaLink="false">https://kazokuoyado.com/updates/2026-12-18-1bda3842</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    <description>掲載内容の見直しに伴い、掲載施設一覧とエリア別件数を最新化しました。</description>
+  </item>
+  <item>
+    <title>長野（軽井沢・別所・昼神・蓼科）20軒のエリア特集を追加</title>
+    <link>https://kazokuoyado.com/updates.html</link>
+    <guid isPermaLink="false">https://kazokuoyado.com/updates/2026-12-18-367b216d</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    <description>長野県内の子連れ向け温泉宿20軒をまとめた特集ページを追加しました。</description>
+  </item>
+  <item>
+    <title>北海道（登別・定山渓・洞爺湖）16軒のエリア特集を追加</title>
+    <link>https://kazokuoyado.com/updates.html</link>
+    <guid isPermaLink="false">https://kazokuoyado.com/updates/2026-12-18-55e6f60c</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    <description>ウェルカムベビー認定宿を含む北海道の子連れ温泉宿16軒の特集ページを追加しました。</description>
+  </item>
+  <item>
+    <title>群馬（草津・伊香保・みなかみ）23軒のエリア特集を追加</title>
+    <link>https://kazokuoyado.com/updates.html</link>
+    <guid isPermaLink="false">https://kazokuoyado.com/updates/2026-12-17-bfed1fb7</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+    <description>群馬県内の客室露天・貸切風呂対応の子連れ温泉宿23軒の特集ページを追加しました。</description>
+  </item>
+  <item>
+    <title>施設許諾の公式写真ギャラリーを公開・更新</title>
+    <link>https://kazokuoyado.com/updates.html</link>
+    <guid isPermaLink="false">https://kazokuoyado.com/updates/2026-12-17-486aa241</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+    <description>宿泊施設から許諾をいただいた公式写真を個別紹介ページに追加しました。</description>
+  </item>
+  <item>
+    <title>施設許諾の公式写真ギャラリーを公開・更新</title>
+    <link>https://kazokuoyado.com/updates.html</link>
+    <guid isPermaLink="false">https://kazokuoyado.com/updates/2026-12-16-38d28c62</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+    <description>宿泊施設から許諾をいただいた公式写真を個別紹介ページに追加しました。</description>
+  </item>
+</channel>
+</rss>

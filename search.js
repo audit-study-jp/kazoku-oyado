@@ -1,6 +1,16 @@
-/* かぞくお宿 6軸クライアント即時絞り込み + 初期20件軽量化ページネーション (search.js) */
+/* かぞくお宿 クライアント即時絞り込み + URL同期(#21) + 並び替え(#22) + かな吸収(#24) + 20件ページネーション (search.js) */
 (function () {
   "use strict";
+
+  // #24 ひらがな・カタカナ・全角半角の違いを吸収
+  function norm(s) {
+    return String(s || "")
+      .normalize("NFKC")
+      .toLowerCase()
+      .replace(/[\u30a1-\u30f6]/g, function (c) {
+        return String.fromCharCode(c.charCodeAt(0) - 0x60);
+      });
+  }
 
   function initSearchPage() {
     var form = document.getElementById("kazoku-search-form");
@@ -13,6 +23,7 @@
     var elDining = document.getElementById("f-dining");
     var elBath = document.getElementById("f-bath");
     var elBudget = document.getElementById("f-budget");
+    var elSort = document.getElementById("f-sort");
     var elQuery = document.getElementById("f-q");
     var elBaby = document.getElementById("f-baby");
     var elThreeGen = document.getElementById("f-threegen");
@@ -21,11 +32,16 @@
     var countEl = document.getElementById("f-count");
     var emptyEl = document.getElementById("f-empty");
 
+    // 事前正規化キャッシュ
+    cards.forEach(function (card, idx) {
+      card._normText = norm(card.dataset.searchText || "");
+      card._origIdx = idx;
+    });
+
     var PAGE_SIZE = 20;
     var visibleLimit = PAGE_SIZE;
     var lastMatched = [];
 
-    // Create load-more container right after #kazoku-results
     var loadMoreWrap = document.getElementById("kazoku-load-more-wrap");
     if (!loadMoreWrap) {
       loadMoreWrap = document.createElement("div");
@@ -60,10 +76,67 @@
     if (params.get("dining") && elDining) elDining.value = params.get("dining");
     if (params.get("bath") && elBath) elBath.value = params.get("bath");
     if (params.get("budget") && elBudget) elBudget.value = params.get("budget");
+    if (params.get("sort") && elSort) elSort.value = params.get("sort");
     if (params.get("q") && elQuery) elQuery.value = params.get("q");
     if (params.get("baby") === "1" && elBaby) elBaby.checked = true;
     if (params.get("threegen") === "1" && elThreeGen) elThreeGen.checked = true;
     if (params.get("wb") === "1" && elWelcomeBaby) elWelcomeBaby.checked = true;
+
+    // #21 検索条件をURLに反映
+    function syncUrl() {
+      var p = new URLSearchParams();
+      if (elArea && elArea.value !== "all") p.set("area", elArea.value);
+      if (elHub && elHub.value !== "all") p.set("hub", elHub.value);
+      if (elDining && elDining.value !== "all") p.set("dining", elDining.value);
+      if (elBath && elBath.value !== "all") p.set("bath", elBath.value);
+      if (elBudget && elBudget.value !== "all") p.set("budget", elBudget.value);
+      if (elSort && elSort.value !== "default") p.set("sort", elSort.value);
+      if (elQuery && elQuery.value.trim()) p.set("q", elQuery.value.trim());
+      if (elBaby && elBaby.checked) p.set("baby", "1");
+      if (elThreeGen && elThreeGen.checked) p.set("threegen", "1");
+      if (elWelcomeBaby && elWelcomeBaby.checked) p.set("wb", "1");
+      var qs = p.toString();
+      try {
+        window.history.replaceState(null, "", qs ? ("?" + qs) : window.location.pathname);
+      } catch (e) {}
+    }
+
+    // #22 並び替え（既定はデータ出力順＝写真＆予約あり優先の4段＋確認設備多い順）
+    function sortMatched(arr, mode) {
+      if (mode === "specs") {
+        arr.sort(function (a, b) {
+          var sa = parseInt(a.dataset.specScore || "0", 10);
+          var sb = parseInt(b.dataset.specScore || "0", 10);
+          if (sb !== sa) return sb - sa;
+          return a._origIdx - b._origIdx;
+        });
+      } else if (mode === "access") {
+        arr.sort(function (a, b) {
+          var aa = parseInt(a.dataset.accessMin || "9999", 10);
+          var ab = parseInt(b.dataset.accessMin || "9999", 10);
+          if (aa !== ab) return aa - ab;
+          return a._origIdx - b._origIdx;
+        });
+      } else if (mode === "price") {
+        arr.sort(function (a, b) {
+          var pa = parseInt(a.dataset.priceMin || "9999999", 10);
+          var pb = parseInt(b.dataset.priceMin || "9999999", 10);
+          if (pa !== pb) return pa - pb;
+          return a._origIdx - b._origIdx;
+        });
+      } else {
+        if (window.KAZOKU_HOTEL_RANKING && typeof window.KAZOKU_HOTEL_RANKING.compareDefault === "function") {
+          arr.sort(window.KAZOKU_HOTEL_RANKING.compareDefault);
+        } else {
+          arr.sort(function (a, b) { return a._origIdx - b._origIdx; });
+        }
+      }
+      var frag = document.createDocumentFragment();
+      for (var i = 0; i < arr.length; i += 1) {
+        frag.appendChild(arr[i]);
+      }
+      list.insertBefore(frag, list.firstChild);
+    }
 
     function renderVisibleSlice() {
       var total = lastMatched.length;
@@ -92,7 +165,9 @@
       var dining = elDining ? elDining.value : "all";
       var bath = elBath ? elBath.value : "all";
       var budget = elBudget ? elBudget.value : "all";
-      var q = elQuery ? elQuery.value.trim().toLowerCase() : "";
+      var sortMode = elSort ? elSort.value : "default";
+      var qRaw = elQuery ? elQuery.value.trim() : "";
+      var qTokens = qRaw ? norm(qRaw).split(/\s+/).filter(Boolean) : [];
       var onlyBaby = elBaby ? elBaby.checked : false;
       var onlyThreeGen = elThreeGen ? elThreeGen.checked : false;
       var onlyWB = elWelcomeBaby ? elWelcomeBaby.checked : false;
@@ -111,6 +186,8 @@
         if (dining === "buffet" && card.dataset.dining !== "buffet") ok = false;
         if (bath === "freeflow" && card.dataset.onsen !== "natural_freeflow") ok = false;
         if (bath === "adjustable" && !(card.dataset.tempadj === "yes_water_add" || card.dataset.tempadj === "yes_thermostat")) ok = false;
+        if (bath === "room_open" && card.dataset.roomOpen !== "1") ok = false;
+        if (bath === "kashikiri" && card.dataset.kashikiri !== "1") ok = false;
         if (budget !== "all") {
           var band = card.dataset.priceBand || "unknown";
           if (budget !== band) ok = false;
@@ -118,9 +195,14 @@
         if (onlyBaby && card.dataset.babyFit !== "1") ok = false;
         if (onlyThreeGen && card.dataset.threeGen !== "1") ok = false;
         if (onlyWB && card.dataset.welcomeBaby !== "1") ok = false;
-        if (q) {
-          var hay = (card.dataset.searchText || "").toLowerCase();
-          if (hay.indexOf(q) === -1) ok = false;
+        if (qTokens.length) {
+          var hay = card._normText;
+          for (var t = 0; t < qTokens.length; t += 1) {
+            if (hay.indexOf(qTokens[t]) === -1) {
+              ok = false;
+              break;
+            }
+          }
         }
         if (ok) {
           lastMatched.push(card);
@@ -129,9 +211,11 @@
         }
       });
 
+      sortMatched(lastMatched, sortMode);
       renderVisibleSlice();
       if (countEl) countEl.textContent = String(lastMatched.length);
       if (emptyEl) emptyEl.hidden = lastMatched.length > 0;
+      syncUrl();
     }
 
     form.addEventListener("input", applyFilter);
@@ -139,6 +223,16 @@
     if (elReset) {
       elReset.addEventListener("click", function () {
         form.reset();
+        if (elArea) elArea.value = "all";
+        if (elHub) elHub.value = "all";
+        if (elDining) elDining.value = "all";
+        if (elBath) elBath.value = "all";
+        if (elBudget) elBudget.value = "all";
+        if (elSort) elSort.value = "default";
+        if (elQuery) elQuery.value = "";
+        if (elBaby) elBaby.checked = false;
+        if (elThreeGen) elThreeGen.checked = false;
+        if (elWelcomeBaby) elWelcomeBaby.checked = false;
         applyFilter();
       });
     }
